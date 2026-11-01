@@ -1,8 +1,8 @@
 𓏴    ࣪  P𝗋𝗈𝖿𝗂𝗅𝖾     :   Mrs Fish  
 
-    ( S-009 )  ——  she/her/hers  .  18yo  .  INTJ-T
+    Wissem Zaimeddine  ——  she/her/hers  .  18yo  
 
-    ᠃  ᠌ ᠌ love insects & animals  :꩜:  HMN0PC1  𓍢  ִ 🐚
+    ( S-009 ) ᠃  love insects & animals  ꩜  HMN0PC1  
 
 💻 I'm currently working on:
 - An Air Theremin project with my team :D!!
