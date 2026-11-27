@@ -5,7 +5,9 @@
     ( S-009 ) ᠃  love insects & animals  ꩜  HMN0PC1  
 
 💻 I'm currently working on:
-- An Air Theremin project with my team :D!!
+- Tesla Coil :DD !!!
+- BMO Project
+- Maze Solver Robot
 
 🕮 I'm currently learning:
 - Deeply about Technical Subjects Fundamentals
