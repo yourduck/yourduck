@@ -11,7 +11,6 @@
 
 🕮 I'm currently learning:
 - Deeply about Technical Subjects Fundamentals
-- Arduino
 
 🛠️ The tools I use:
 - Visual Studio Code
