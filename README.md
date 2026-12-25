@@ -5,8 +5,10 @@
     ( S-009 ) ᠃  love insects & animals  ꩜  HMN0PC1  
 
 💻 I'm currently working on:
-- BMO Project
+- IEEEDUINO Project
 - Maze Solver Robot
+- BMO Project
+- TV Head
 
 🕮 I'm currently learning:
 - Deeply about Technical Subjects Fundamentals
@@ -16,5 +18,6 @@
 - Visual Studio Code
 - Overleaf
 - Blender
+- Anthropic's Claude AI
 
-😉 Fun fact: earth’s rotation is changing speed
+⋆˚꩜｡ Fun fact: earth’s rotation is changing speed
