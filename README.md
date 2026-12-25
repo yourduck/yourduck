@@ -2,7 +2,7 @@
 
     Wissem Zaimeddine  ——  she/her/hers  .  18yo  
 
-    ( S-009 ) ᠃  love insects & animals  🐟  HMN0PC1  
+    ( S-009 ) ᠃  love insects & animals  𓇼  HMN0PC1  
 
 (ง'̀-'́)ง I'm currently working on:
 - IEEEDUINO Project
