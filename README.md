@@ -21,3 +21,8 @@
 - Anthropic's Claude AI
 
 ⋆˚꩜｡ Fun fact: earth’s rotation is changing speed
+
+<p align="right">
+  <img src="octocat.png" alt="my octocat" width="180"><br>
+  <sub>made with <a href="https://myoctocat.com/build-your-octocat/">Build your Octocat</a></sub>
+</p>
