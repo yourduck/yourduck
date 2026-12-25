@@ -10,7 +10,7 @@
 - BMO Project
 - TV Head
 
-𓂃🪶 I'm currently learning:
+𓂃 I'm currently learning:
 - Deeply about Technical Subjects Fundamentals
 - Astronomy & Astrophysics
 
