@@ -1,20 +1,20 @@
-𓏴    ࣪  P𝗋𝗈𝖿𝗂𝗅𝖾     :   Mrs Fish  
+𓏴    ࣪  P𝗋𝗈𝖿𝗂𝗅𝖾     :   Mrs Fish  𓆝 𓆟 𓆞
 
     Wissem Zaimeddine  ——  she/her/hers  .  18yo  
 
-    ( S-009 ) ᠃  love insects & animals  ꩜  HMN0PC1  
+    ( S-009 ) ᠃  love insects & animals  🐟  HMN0PC1  
 
-💻 I'm currently working on:
+(ง'̀-'́)ง I'm currently working on:
 - IEEEDUINO Project
 - Maze Solver Robot
 - BMO Project
 - TV Head
 
-🕮 I'm currently learning:
+📚 I'm currently learning:
 - Deeply about Technical Subjects Fundamentals
 - Astronomy & Astrophysics
 
-🛠️ The tools I use:
+⚒ The tools I use:
 - Visual Studio Code
 - Overleaf
 - Blender
